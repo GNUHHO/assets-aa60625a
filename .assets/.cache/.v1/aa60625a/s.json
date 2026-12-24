@@ -1,1 +1,1 @@
-{"run":"51548819707","url":"","port":"","health":"","restarts":0,"up":21013,"ts":1798123066,"status":"stopped","err":"Traceback (most recent call last):","next":"diegovaz26/assets-aa60625a","next_ts":1798122780}
+{"run":"51646416130","url":"","port":"","health":"","restarts":0,"up":83,"ts":1798137980,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":0}
